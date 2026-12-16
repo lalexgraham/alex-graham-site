@@ -1,11 +1,13 @@
-@font-face{font-family:Fraunces;font-weight:400;font-display:swap;src:url(fonts/fraunces-400.woff2) format("woff2")}
-@font-face{font-family:Fraunces;font-weight:600;font-display:swap;src:url(fonts/fraunces-600.woff2) format("woff2")}
-@font-face{font-family:Fraunces;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/fraunces-italic.woff2) format("woff2")}
-@font-face{font-family:"Nunito Sans";font-weight:400;font-display:swap;src:url(fonts/nunito-sans-400.woff2) format("woff2")}
-@font-face{font-family:"Nunito Sans";font-weight:700;font-display:swap;src:url(fonts/nunito-sans-700.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-weight:400;font-display:swap;src:url(fonts/dm-serif-400.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/dm-serif-italic.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(fonts/inter-500.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(fonts/inter-700.woff2) format("woff2")}
 @font-face{font-family:Caveat;font-weight:600;font-display:swap;src:url(fonts/caveat-600.woff2) format("woff2")}
-:root{--paper:#FBF7F0;--cream:#F4ECDF;--sage:#E3EADC;--forest:#274433;--ink:#33413A;--clay:#A6502F;--clay-dark:#86401F;
---serif:Fraunces,Georgia,serif;--sans:"Nunito Sans",system-ui,sans-serif;--hand:Caveat,cursive}
+:root{--paper:#faf9f7;--stone:#f0eeea;--rule:#e2ddd6;--ink:#544b42;
+--g50:#eef5f3;--g100:#d9eae5;--g200:#b8d3cb;--g500:#3d7268;--g600:#325e55;--g700:#274843;--g800:#1c3330;
+--forest:#1c3330;--clay:#325e55;--clay-dark:#274843;--sage:#d9eae5;--cream:#fff;
+--serif:"DM Serif Display",Georgia,serif;--sans:Inter,system-ui,sans-serif;--hand:Caveat,cursive}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -75,4 +77,63 @@ footer{font-size:15px;padding-top:24px;padding-bottom:40px;text-align:center;bor
 .band,.care,.trust,.end{padding-top:48px;padding-bottom:48px}
 .notes{gap:8px}
 body{font-size:18px}
+}
+
+/* Kintera cues: DM Serif + Inter, wide 12-column layout, ruled sections, square-ish buttons */
+body{font-size:18px}
+h1,h2,h3,.brand,.notes strong{color:var(--g800);font-weight:400}
+h1{font-size:clamp(38px,4.1vw,54px);line-height:1.07}
+h1 em{color:var(--g500);display:block}
+h2{font-size:clamp(30px,4vw,48px)}
+h3{font-style:normal;font-size:23px}
+a{color:var(--g600)}
+:focus-visible{outline-color:var(--g500)}
+.wrap{max-width:1152px}
+.concept{background:var(--g800);color:#fff}
+.top{padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;font-size:23px}
+.brand span{font:500 12px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--g500);border-left:1px solid var(--rule);padding-left:12px}
+.btn{background:var(--g800);border-radius:6px;font-weight:500;padding:14px 32px}
+.btn:hover{background:var(--g600)}
+.quiet{font-weight:500}
+.hero{grid-template-columns:7fr 5fr;gap:64px;padding-top:32px;padding-bottom:16px}
+.sub{color:var(--ink);font-size:20px}
+.sub strong{color:var(--g800)}
+.aside{font:400 15px var(--sans);color:var(--g500)}
+.print{transform:none;background:none;padding:0;box-shadow:none;border-radius:0;width:100%;max-width:420px}
+.print img{border-radius:4px}
+.print figcaption{color:var(--g600);text-align:left}
+.band,.care,.trust,.end{padding-top:104px;padding-bottom:104px}
+.sage{background:var(--g50)}
+.cream{background:#fff;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.two{grid-template-columns:5fr 6fr;gap:64px}
+.own{color:var(--g700);font-style:italic}
+.hand{color:var(--g500)}
+.video{border-radius:4px;box-shadow:none}
+.cap{font:400 15px var(--sans)}
+.notes{gap:48px}
+.notes p{border-top:1px solid var(--rule)}
+.offers{gap:0 64px}
+.offers li{background:none;border-radius:0;border-top:1px solid var(--rule);padding:32px 0}
+.wins li{border-color:var(--rule)}
+.wins strong{color:var(--g800)}
+.quotes figure{background:var(--stone);border-radius:4px;box-shadow:none}
+#promise{background:var(--g800);color:#d9eae5}
+#promise h2{color:#fff}
+#promise a{color:#fff}
+#promise :focus-visible{outline-color:#fff}
+.ticks li::before{border-color:var(--g200)}
+.end{padding-bottom:56px}
+footer{border:0;background:var(--g800);color:var(--g100);max-width:none}
+footer p{margin:0 auto}
+.grove{display:flex;justify-content:center;align-items:flex-end;gap:6px;margin-bottom:20px;opacity:.45}
+.grove img{width:14px;height:auto}
+.grove img:nth-child(2){width:22px}
+@media(max-width:860px){
+.hero,.two{grid-template-columns:1fr}
+.hero{padding-top:32px}
+.band,.care,.trust,.end{padding-top:64px;padding-bottom:64px}
+.offers,.notes{gap:0}
+.brand span{display:none}
+.brand{font-size:19px}
 }
